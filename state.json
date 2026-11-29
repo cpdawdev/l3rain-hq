@@ -33,14 +33,14 @@
   "usage": {
     "capActive": false,
     "capReason": null,
-    "resetIso": "2026-11-29T01:00:00Z",
-    "windowStartIso": "2026-11-28T20:00:00Z",
+    "resetIso": "2026-11-29T11:00:00Z",
+    "windowStartIso": "2026-11-29T06:00:00Z",
     "fiveHour": {
-      "startIso": "2026-11-28T20:00:00Z",
-      "resetIso": "2026-11-29T01:00:00Z",
-      "pctElapsed": 89,
+      "startIso": "2026-11-29T06:00:00Z",
+      "resetIso": "2026-11-29T11:00:00Z",
+      "pctElapsed": 26,
       "usedPct": null,
-      "secsToReset": 1945,
+      "secsToReset": 13365,
       "windowOpen": true
     },
     "weekly": null,
@@ -65,12 +65,12 @@
     },
     {
       "k": "Usage",
-      "v": "5h window 89%",
+      "v": "5h window 26%",
       "c": "#67e8f9"
     },
     {
       "k": "Updated",
-      "v": "2026-11-29T00:27Z",
+      "v": "2026-11-29T07:17Z",
       "c": "#67e8f9"
     }
   ]
