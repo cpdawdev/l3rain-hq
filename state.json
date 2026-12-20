@@ -40,7 +40,7 @@
       "resetIso": "2026-12-20T12:00:00Z",
       "pctElapsed": 22,
       "usedPct": null,
-      "secsToReset": 14020,
+      "secsToReset": 14000,
       "windowOpen": true
     },
     "weekly": null,
