@@ -38,9 +38,9 @@
     "fiveHour": {
       "startIso": "2027-01-02T10:00:00Z",
       "resetIso": "2027-01-02T15:00:00Z",
-      "pctElapsed": 83,
+      "pctElapsed": 84,
       "usedPct": null,
-      "secsToReset": 2992,
+      "secsToReset": 2907,
       "windowOpen": true
     },
     "weekly": null,
@@ -65,12 +65,12 @@
     },
     {
       "k": "Usage",
-      "v": "5h window 83%",
+      "v": "5h window 84%",
       "c": "#67e8f9"
     },
     {
       "k": "Updated",
-      "v": "2027-01-02T14:10Z",
+      "v": "2027-01-02T14:11Z",
       "c": "#67e8f9"
     }
   ]
