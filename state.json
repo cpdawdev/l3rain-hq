@@ -40,7 +40,7 @@
       "resetIso": "2027-01-02T10:00:00Z",
       "pctElapsed": 14,
       "usedPct": null,
-      "secsToReset": 15426,
+      "secsToReset": 15412,
       "windowOpen": true
     },
     "weekly": null,
@@ -70,7 +70,7 @@
     },
     {
       "k": "Updated",
-      "v": "2027-01-02T05:42Z",
+      "v": "2027-01-02T05:43Z",
       "c": "#67e8f9"
     }
   ]
